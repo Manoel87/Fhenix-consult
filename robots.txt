@@ -1,4 +1,44 @@
+# robots.txt — FHENIX Consultoria & Treinamento
+# https://fhenixconsultorias.com.br
+
+# Regra geral: todos os rastreadores podem acessar o site
 User-agent: *
+Allow: /
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+
+# Google (uso em IA generativa: Gemini / Vertex AI)
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI: treinamento
+User-agent: GPTBot
+Allow: /
+
+# OpenAI: busca do ChatGPT
+User-agent: OAI-SearchBot
+Allow: /
+
+# OpenAI: acesso quando o usuário pede ao ChatGPT para abrir uma página
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Anthropic: coleta de dados
+User-agent: ClaudeBot
+Allow: /
+
+# Anthropic: busca do Claude
+User-agent: Claude-SearchBot
+Allow: /
+
+# Apple Intelligence
+User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: https://fhenixconsultorias.com.br/sitemap.xml
