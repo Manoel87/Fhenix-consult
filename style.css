@@ -105,6 +105,22 @@ nav a:hover{color:var(--g)}
 @media(min-width:1024px) and (max-width:1279.98px){.brand small{display:none}}
 @media(hover:hover) and (min-width:1024px){.dd:hover .dd-menu{display:block}.dd:hover .dd-btn{color:var(--g)}}
 
+/* AJUSTE: menu desktop x botão "Solicitar Proposta" (evita o botão cobrir o último item).
+   A fonte/espaçamento do menu usavam clamp() com vw e continuavam crescendo, mas o container
+   parava em 1240px. Aqui os valores ficam fixos e o cabeçalho ganha mais largura. */
+@media(min-width:1280px){
+ header .wrap{max-width:1400px}
+ .nav{gap:24px}
+ nav{flex:1 1 auto;display:flex;justify-content:center;min-width:0}
+ nav>ul{gap:16px;font-size:14px}
+ .nav>.btn{font-size:14px;padding:9px 22px}
+ .brand small{display:none}
+}
+@media(min-width:1440px){
+ .brand small{display:block}
+ nav>ul{gap:20px}
+}
+
 /* =========================================================
    HERO
    ========================================================= */
